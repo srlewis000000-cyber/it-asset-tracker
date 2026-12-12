@@ -1,0 +1,5 @@
+Tag,Type,Make/Model,Status,Warranty end,Days left
+IT-1001,LAPTOP,Contoso ProBook 14 G3,ASSIGNED,2026-12-17,6
+IT-1011,NETWORK,Northwind Switch 24P,IN_STOCK,2026-12-23,12
+IT-1002,LAPTOP,Contoso ProBook 14 G3,ASSIGNED,2026-12-29,18
+IT-1005,DESKTOP,Adatum WorkCenter 7,ASSIGNED,2027-01-07,27

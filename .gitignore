@@ -1,0 +1,15 @@
+# build output
+target/
+
+# local databases and CSV exports
+*.db
+*.db-journal
+/*.csv
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
