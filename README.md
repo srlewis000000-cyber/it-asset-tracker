@@ -399,11 +399,11 @@ so the DAO tests run the same SQL the app does.
 - **CSV export is safe to open in Excel.** Fields are quoted per RFC 4180, and text starting with
   `=`, `+`, `-` or `@` gets a leading apostrophe so a spreadsheet won't run it as a formula.
 
-## What I learned
+## Key takeaways
 
 - SQLite ignores `REFERENCES` unless you turn on `PRAGMA foreign_keys` for each connection. There is a
   test that inserts an assignment for an asset that doesn't exist, just to prove it is on.
-- An in-memory SQLite database disappears when its connection closes, which pushed me toward the
+- An in-memory SQLite database disappears when its connection closes, which is why the app uses a
   single shared connection design.
 - Writing the use case table first made the service methods obvious. Each row became a method and each
   rule became a test.
