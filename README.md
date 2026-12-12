@@ -5,7 +5,7 @@
 A Java 17 console application for a small IT department. It tracks equipment, who has it,
 and the support tickets filed against it. Data lives in SQLite and is accessed through JDBC.
 
-I built it as a systems analysis + programming project: start from the problem and the use cases,
+It is a systems analysis + programming project: start from the problem and the use cases,
 design the database, then build the code in layers (model, DAO, service, UI) with tests for the
 business rules.
 
